@@ -1,0 +1,10 @@
+Dataset/其他/国家/建筑信息模型储存标准.pdf
+__pycache__/
+*.pyc
+outputs/
+base/
+.env
+*.bin
+*.pt
+*.safetensors
+.venv/

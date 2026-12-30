@@ -1,0 +1,5 @@
+torch==2.1.2
+transformers==4.48.0
+PyYAML==6.0.2
+numpy<2
+ltp==4.2.14

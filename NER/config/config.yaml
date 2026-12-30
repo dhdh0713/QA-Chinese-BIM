@@ -1,0 +1,4 @@
+model: google-bert/bert-base-chinese
+max_length: 128
+seed: 42
+checkpoint: outputs/bim-ner

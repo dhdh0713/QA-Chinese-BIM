@@ -1,0 +1,39 @@
+# Model Configuration
+model:
+  name: "DeepSeek-V3"
+  deployment: "local"
+  hardware: "Huawei Ascend 910B"
+  container_runtime: "Docker"
+
+# Generation Configuration
+generation:
+  temperature: 0.0
+  max_tokens: 1024
+
+# Dense embedding and vector index configuration
+embedding:
+  model: "BAAI/bge-m3"
+  dimension: 1024
+
+vector_database:
+  engine: "Redis"
+  index_algorithm: "FLAT"
+  distance_metric: "COSINE"
+  data_type: "FLOAT32"
+
+# Retrieval Configuration
+retrieval:
+  top_k: 5
+  similarity_threshold: null
+  ranking: "cosine_distance_ascending"
+  index_strategy: "separate_vector_indexes"
+
+# Knowledge Chunking
+chunking:
+  text:
+    strategy: "chapter_hierarchy"
+    chunk_size: "variable"
+
+  graph:
+    strategy: "entity_neighborhood"
+    chunk_size: "variable"
